@@ -1,1 +1,2 @@
 "hello from Minh" 
+goodbye from Minh 
